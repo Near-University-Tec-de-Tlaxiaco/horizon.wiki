@@ -19,7 +19,7 @@
 
 # DOCUMENTO DE ARQUITECTURA
 
-7. [DIAGRAMA] [Diagrama de clases]
+7. [] [Diagrama de clases]
 
 
 
