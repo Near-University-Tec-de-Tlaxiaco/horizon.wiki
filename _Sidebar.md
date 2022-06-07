@@ -17,6 +17,11 @@
 > * 5.3 [Requisitos No Funcionales][no funcionales]
 6. [Matriz De Rastreabilidad Objetivos/Requisitos][matriz]
 
+# DOCUMENTO DE ARQUITECTURA
+
+1. [DIAGRAMA DE CLASES] [ Diagrama de clases]
+
+
 
 [home]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/BIENVENIDOS-A-HORIZON
 [portada]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/PORTADA
@@ -36,5 +41,5 @@
 [no funcionales]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/REQUISITOS-NO--FUNCIONALES
 [matriz]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Matriz-de-rastreabilidad-objetivos-requisitos
 
-# DOCUMENTO DE ARQUITECTURA
+
 
