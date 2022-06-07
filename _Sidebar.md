@@ -24,7 +24,7 @@
 3.  [Diseño de mockup Sprint 3]
 4.  [Codificación de contrato Sprint 4]
 5.  [Pruebas]
- .  [Conclusión]
+6.  [Conclusión]
 
 
 [home]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/BIENVENIDOS-A-HORIZON
