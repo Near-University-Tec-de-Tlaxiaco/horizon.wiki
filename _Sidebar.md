@@ -19,7 +19,7 @@
 
 # DOCUMENTO DE ARQUITECTURA
 
-7. [DIAGRAMA DE CLASES] [ Diagrama de clases]
+7. [DIAGRAMA DE CLASES] [Diagrama de clases]
 
 
 
@@ -40,7 +40,7 @@
 [casos de sistema]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Casos-de-uso-del-sistema
 [no funcionales]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/REQUISITOS-NO--FUNCIONALES
 [matriz]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Matriz-de-rastreabilidad-objetivos-requisitos
-
+[Diagrama de clases]: https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/wiki/Diagrama-de-clases
 
 
 
