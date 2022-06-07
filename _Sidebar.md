@@ -35,3 +35,6 @@
 [casos de sistema]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Casos-de-uso-del-sistema
 [no funcionales]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/REQUISITOS-NO--FUNCIONALES
 [matriz]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Matriz-de-rastreabilidad-objetivos-requisitos
+
+# DOCUMENTO DE ARQUITECTURA
+
