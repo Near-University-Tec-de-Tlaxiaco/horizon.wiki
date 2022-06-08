@@ -20,10 +20,9 @@
 # DOCUMENTO DE ARQUITECTURA
 
 1.  [Diagrama de clases]
-2.  [Metodología de Desarrollo Sprint 2]
-3.  [Diseño de mockup Sprint 3]
-4.  [Codificación de contrato Sprint 4]
-5.  [Pruebas]
+2.  [Diseño de mockup Sprint 3]
+3.  [Codificación de contrato Sprint 4]
+4.  [Pruebas]
 *   [Conclusión]
 
 
@@ -45,7 +44,6 @@
 [no funcionales]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/REQUISITOS-NO--FUNCIONALES
 [matriz]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Matriz-de-rastreabilidad-objetivos-requisitos
 [Diagrama de clases]: https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/wiki/Diagrama-de-clases
-[Metodología de Desarrollo Sprint 2]: https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/wiki/Metodolog%C3%ADa-de-Desarrollo--Sprint-2
 [Diseño de mockup Sprint 3]: https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/wiki/Dise%C3%B1o-de-mockup-Sprint-3
 [Codificación de contrato Sprint 4]: https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/wiki/Codificaci%C3%B3n-de-contrato-Sprint-4
 [Pruebas]: https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/wiki/Pruebas
