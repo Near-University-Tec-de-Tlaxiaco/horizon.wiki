@@ -22,13 +22,13 @@
 
 ![vivo](https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/blob/WIKI/en%20vivo.png)
   
-       ilustración 18. Cursos en Directo
+       ilustración 17. Cursos en Directo
 
 ![mas op](https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/blob/WIKI/mas%20op.png)
  
-       ilustración 19. Mas opciones Para la Pagina
+       ilustración 18. Mas opciones Para la Pagina
 
 ![Figma](https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/blob/WIKI/figma.png)
 
-      ilustración 19. https://www.figma.com/file/iZHiyEk1gz5lM6qmrMRLUA/Horizon?node-id=0%3A1
+      ilustración 19.  link de figma: https://www.figma.com/file/iZHiyEk1gz5lM6qmrMRLUA/Horizon?node-id=0%3A1
  
