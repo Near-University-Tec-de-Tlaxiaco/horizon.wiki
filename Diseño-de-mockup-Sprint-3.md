@@ -9,5 +9,5 @@
        ilustración 13. Comenzar a registrar
 
 
-![Enlace para ir a Figma](https://www.figma.com/file/iZHiyEk1gz5lM6qmrMRLUA/Horizon?node-id=0%3A1)
+ Enlace a Figma https://www.figma.com/file/iZHiyEk1gz5lM6qmrMRLUA/Horizon?node-id=0%3A1
  
