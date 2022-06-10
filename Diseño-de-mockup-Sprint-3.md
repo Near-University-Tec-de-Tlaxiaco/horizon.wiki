@@ -8,6 +8,27 @@
 
        ilustración 13. Comenzar a registrar
 
+![logear](https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/blob/WIKI/walle.png)
+       
+       ilustración 14. Nos logeamos a nuestra cuenta.
 
- Enlace a Figma https://www.figma.com/file/iZHiyEk1gz5lM6qmrMRLUA/Horizon?node-id=0%3A1
+![principal](https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/blob/WIKI/inicio.png)
+
+       ilustración 15. Pagina principal o menú de Horizon
+
+![basico](https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/blob/WIKI/curso.png)
+ 
+       ilustración 16. Cursos Básicos
+
+![vivo](https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/blob/WIKI/en%20vivo.png)
+  
+       ilustración 18. Cursos en Directo
+
+![mas op](https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/blob/WIKI/mas%20op.png)
+ 
+       ilustración 19. Mas opciones Para la Pagina
+
+![Figma](https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/blob/WIKI/figma.png)
+
+      ilustración 19. https://www.figma.com/file/iZHiyEk1gz5lM6qmrMRLUA/Horizon?node-id=0%3A1
  
