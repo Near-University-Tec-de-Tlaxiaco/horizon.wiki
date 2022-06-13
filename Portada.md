@@ -9,6 +9,4 @@
 > > > ### **REALIZADO POR:**
 > > > 
  > > > > ###    CARLOS CHRISTIAN HERNANDEZ MATRA
- > > > > ###   KARLA VASQUEZ ORTIZ
  > > > > ###    ANDRE EMMANUEL LUNA GONZALEZ
- > > > > ###   CRISTIAN JOSE SARMIENTO
