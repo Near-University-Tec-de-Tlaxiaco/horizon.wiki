@@ -1,0 +1,3 @@
+# DESCRIPCIÓN DEL SISTEMA
+
+* Plataforma (Aplicación) que ayude a los estudiantes de todos los niveles educativos primaria hasta universidad, que permita encontrar profesores de distintos niveles dispuestos a proporcionar asesorías utilizando (La forma de comunicación más apropiada) fundamentado en una clase reservada o en línea. El pago seria realizado por el usuario que haya reservado o participado en una clase en línea y como creadores/fundadores tomaríamos un porcentaje del pago. 
