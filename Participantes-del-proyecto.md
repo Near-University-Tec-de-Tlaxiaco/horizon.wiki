@@ -1,4 +1,4 @@
-# Participantes del proyecto
+
  | **Nombre** | **Rol** | 
   |------------|-----|
   |@Karla Vazques Ortiz| Lider del Proyecto :+1:
