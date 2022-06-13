@@ -27,21 +27,21 @@
 
 
 [home]: https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/wiki
-[portada]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/PORTADA
-[Índice]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/%C3%8DNDICE
-[figuras]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Lista-de-Ilustraciones
-[tablas]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Lista-de-Tablas
-[Introducción]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/INTRODUCCI%C3%93N
-[participantes]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/PARTICIPANTES-DEL-PROYECTO
-[descripción]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/DESCRIPCI%C3%93N-DEL-SISTEMA
-[objetivos]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/OBJETIVOS-DEL-SISTEMA
-[catálogos]:https://github.com/SistemasTecTlaxiaco/Horizon/wiki/CAT%C3%81LOGO-DE-REQUISITOS-DEL-SISTEMA
-[almacenamiento]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Requisitos-De-Almacenamiento-Del-Sistema
-[funcionales]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/REQUISITOS-FUNCIONALES
-[casos de uso]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Diagramas-de-casos-de-uso
-[actores]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Definici%C3%B3n-de-actores
-[casos de sistema]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Casos-de-uso-del-sistema
-[no funcionales]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/REQUISITOS-NO--FUNCIONALES
+[portada]: https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/wiki/Portada
+[Índice]: https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/wiki/%C3%8Dndice
+[figuras]: https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/wiki/Lista-de-ilustraciones
+[tablas]: https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/wiki/Lista-de-Tablas
+[Introducción]: https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/wiki/Introducci%C3%B3n
+[participantes]: https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/wiki/Participantes-del-proyecto
+[descripción]: https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/wiki/DESCRIPCI%C3%93N-DEL-SISTEMA
+[objetivos]: https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/wiki/OBJETIVOS-DEL-SISTEMA
+[catálogos]: https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/wiki/CAT%C3%81LOGO-DE-REQUISITOS-DEL-SISTEMA
+[almacenamiento]: https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/wiki/Requisitos-De-Almacenamiento-Del-Sistema
+[funcionales]: https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/wiki/REQUISITOS-FUNCIONALES
+[casos de uso]: https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/wiki/Diagrama-de-caso-de-usos
+[actores]: https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/wiki/Definici%C3%B3n-de-Actores
+[casos de sistema]: https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/wiki/Casos-de-Usos-de-Sistema
+[no funcionales]: https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/wiki/REQUISITOS-NO-FUNCIONALES
 [matriz]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Matriz-de-rastreabilidad-objetivos-requisitos
 [Diagrama de clases]: https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/wiki/Diagrama-de-clases
 [Diseño de mockup Sprint 3]: https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/wiki/Dise%C3%B1o-de-mockup-Sprint-3
