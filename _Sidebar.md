@@ -26,7 +26,7 @@
 *   [Conclusión]
 
 
-[home]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/BIENVENIDOS-A-HORIZON
+[home]: https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/wiki
 [portada]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/PORTADA
 [Índice]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/%C3%8DNDICE
 [figuras]: https://github.com/SistemasTecTlaxiaco/Horizon/wiki/Lista-de-Ilustraciones
