@@ -1,1 +1,1 @@
-Lo presentado en la wiki, es un recopilacion de varios trabajos realizados en el semestre y de igual manera, estos nos sirvieron para poder darle una base mas solida a nuestro proyecto, el cual esta centrado en una aplicacion que nos ayude al aprendizaje a distancia 
+Lo presentado en la wiki, es un recopilación de varios trabajos realizados en el semestre y de igual manera, estos nos sirvieron para poder darle una base mas solida a nuestro proyecto, el cual esta centrado en una aplicación que nos ayude al aprendizaje a distancia,
