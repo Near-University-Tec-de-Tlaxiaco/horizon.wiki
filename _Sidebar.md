@@ -50,7 +50,7 @@
 [Diseño de mockup Sprint 3]: https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/wiki/Dise%C3%B1o-de-mockup-Sprint-3
 [Codificación de contrato Sprint 4]: https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/wiki/Codificaci%C3%B3n-de-contrato-Sprint-4
 [Pruebas]: https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/wiki/Pruebas
-[Metricas de calidad]: https://github.com/SistemasTecTlaxiaco/practica-5-practica-de-calidad-metricas-con-sonarcloud-balam/issues/1
+[Métricas de calidad]: https://github.com/SistemasTecTlaxiaco/practica-5-practica-de-calidad-metricas-con-sonarcloud-balam/issues/1
 [Test Trail]:https://github.com/SistemasTecTlaxiaco/actividad-6-practica-de-calidad-de-testrail-con-wallet-entrevista-gestion-de-proyectos/issues/1
 [Estructura de Desglose de Trabajo (EDT)]: https://github.com/SistemasTecTlaxiaco/actividad-7-estructura-de-desglose-de-trabajo-edt-entrevista-gestion-de-proyectos/issues/1
 [Conclusión]: https://github.com/Near-University-Tec-de-Tlaxiaco/horizon/wiki/Conclusi%C3%B3n
